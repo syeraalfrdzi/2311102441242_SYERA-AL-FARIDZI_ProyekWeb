@@ -1,0 +1,11 @@
+# Foto bukti hasil upload pengguna tidak ikut repo
+assets/uploads/*
+!assets/uploads/.gitkeep
+!assets/uploads/.htaccess
+
+# File sistem
+.DS_Store
+Thumbs.db
+
+# Worktree lokal Claude Code
+.claude/worktrees/
